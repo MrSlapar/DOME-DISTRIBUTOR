@@ -1,0 +1,205 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Docker
+.docker/
+
+# Database
+*.db
+*.sqlite3
+
+# Redis dump
+dump.rdb
+
+# Temporary files
+tmp/
+temp/
+.tmp/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Backup files
+*.bak
+*.backup
+*.swp
+*.swo
+
+# Local configuration overrides
+config/local.yaml
+config/local.yml
+docker-compose.override.yml
+
+# SSL certificates and keys
+*.pem
+*.key
+*.crt
+*.cert
+
+# Kubernetes secrets
+secrets/
+*.secret.yaml
+
+# Performance test results
+locustfile.py
+performance-results/
+
+# Documentation build
+site/
+docs/_build/
+
+# Coverage reports
+coverage.xml
+*.cover
+.hypothesis/
+
+# Profiling data
+.prof
+
+# Local development data
+data/
+cache/
+
+# IDE specific files
+.project
+.pydevproject
+
+# Rope project settings
+.ropeproject
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# SQLAlchemy
+instance/
+
+# Package files
+*.tar.gz
+*.zip
+
+# Editor backups
+*~
+
+# Local redis data
+redis-data/
+
+# Blockchain API keys and sensitive data
+*.api.key
+*.private.key
+blockchain-credentials/
+
+# Git specific
+.git/
+*.orig
+
+# Documentation (kept locally only, not in repo)
+docs/
+
+# Claude AI files
+claude.md
+CLAUDE.md
+.claude/
+
+# IDE and editor files
+*.swp
+*.swo
+*~
+
+# Test artifacts
+.pytest_cache/
+test-results/
+coverage-reports/
+
+# Development specific
+dev-notes.md
+TODO.md
+demo_*.py
+demo_*.sh
+test_phase*.py
+setup_*.sh
+*_SUMMARY.md
+*_CHECKLIST.md
+*_GUIDE.md
+REPOSITORY_CLEANUP_PLAN.md
+
+# Deployment artifacts
+deployment/
+kubernetes/secrets/
